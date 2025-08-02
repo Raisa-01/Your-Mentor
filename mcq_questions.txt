@@ -1,0 +1,60 @@
+1. Which industries has AI transformed?
+A. Fashion and Sports
+B. Agriculture and Music
+C. Healthcare and Finance
+D. Construction and Art
+Answer: C
+2. What is a major concern about AI?
+A. Cost of development
+B. Battery consumption
+C. Data privacy and job loss
+D. Color themes
+Answer: C
+3. How does AI provide insights?
+A. By guessing
+B. By reading books
+C. By machine learning on data
+D. By public opinion
+Answer: C
+4. What are the ethical concerns with AI?
+A. Internet speed
+B. Screen size
+C. Privacy, surveillance, job impact
+D. Clothing styles
+Answer: C
+5. How can AI be used in education?
+A. Creating games
+B. Personalizing learning and automating tasks
+C. Giving grades manually
+D. Blocking websites
+Answer: B
+6. What technology does AI use to analyze data?
+A. Blockchain
+B. Machine Learning
+C. 5G
+D. IoT
+Answer: B
+7. What does AI stand for?
+A. Automated Interface
+B. Artificial Information
+C. Artificial Intelligence
+D. Advanced Innovation
+Answer: C
+8. Which field benefits the most from AI-based diagnosis?
+A. Education
+B. Fashion
+C. Healthcare
+D. Politics
+Answer: C
+9. What is the goal of using AI in customer service?
+A. Replace all humans
+B. Make calls
+C. Provide 24/7 support
+D. Send emails
+Answer: C
+10. What risk is associated with AI replacing human jobs?
+A. Traffic
+B. Economic inequality
+C. Cold weather
+D. Screen brightness
+Answer: B
